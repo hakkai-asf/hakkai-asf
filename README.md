@@ -1,18 +1,73 @@
-# 💫 About Me:
-I am an Aspiring Fullstack Web Developer, blending robust backend architecture with intuitive frontend experiences. With a proven track record of academic excellence—serving as my Senior High School Batch Valedictorian and earning a spot as a National University Dean’s Lister—I channel my dedication into building impactful digital solutions. My project experience spans developing full-stack web applications, leveraging modern technologies like Next.js, React, Firebase, and Supabase. Beyond coding, my background in multimedia editing and layout design gives me a unique edge in creating web experiences that are as visually engaging as they are technically sound
+<p align="center">
+  <img src="assets/hands-banner.gif" width="100%" alt="Animated monochrome halftone hands reaching toward each other" />
+</p>
 
+<p align="center"><sub>HARRY NIELSEN M. LAGTO&nbsp;&nbsp; / &nbsp;&nbsp;FULL-STACK DEVELOPER&nbsp;&nbsp; / &nbsp;&nbsp;MANILA, PH</sub></p>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/harry.lagto) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/harry-nielsen-lagto-5a6776307/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:harrylagto@gmail.com) 
+<h1 align="center">Ideas, built to work.</h1>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![OpenStack](https://img.shields.io/badge/Openstack-%23f01742.svg?style=for-the-badge&logo=openstack&logoColor=white) ![Codeberg](https://img.shields.io/badge/Codeberg-2185D0?style=for-the-badge&logo=Codeberg&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Ant-Design](https://img.shields.io/badge/-AntDesign-%230170FE?style=for-the-badge&logo=ant-design&logoColor=white) ![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Ember](https://img.shields.io/badge/ember-1C1E24?style=for-the-badge&logo=ember.js&logoColor=#D04A37) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Apache Ant](https://img.shields.io/badge/Apache%20Ant-A81C7D?style=for-the-badge&logo=Apache%20Ant&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=hakkai-asf&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=hakkai-asf&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=hakkai-asf&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  I build useful digital products with a designer's eye and an engineer's attention to the details beneath the surface.
+</p>
+
+<p align="center">
+  <a href="https://hakkai-menu.vercel.app/">PORTFOLIO</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/harry-nielsen-lagto-5a6776307/">LINKEDIN</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:harrylagto@gmail.com">EMAIL</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/hakkai-asf?tab=repositories">GITHUB</a>
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=hakkai-asf&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 01 / ABOUT
+
+<table>
+  <tr>
+    <td width="72%" valign="top">
+      I'm Harry, a full-stack developer and Syncra co-founder studying Information Technology at National University, specializing in mobile and web development. I work across product design, frontend, backend, and real-time systems—from the first interaction to the infrastructure that makes it reliable.<br/><br/>
+      My background in multimedia and layout design shapes how I build: considered interfaces, clear flows, and practical software for real people. Currently exploring the intersection of immersive web experiences, mobile products, and AI-assisted tools.
+    </td>
+    <td width="28%" align="center" valign="middle">
+      <img src="assets/binary-mark.gif" width="190" alt="Animated monochrome binary sculpture" />
+    </td>
+  </tr>
+</table>
+
+### 02 / SELECTED WORK
+
+|  | Project | What I built |
+| :--- | :--- | :--- |
+| <img src="assets/klase.jpg" width="220" alt="Klase classroom landing page" /> | **[Klase](https://klase-room.vercel.app/)**<br/>3D multiplayer classroom | A browser-based classroom with customizable avatars, real-time movement, proximity chat, Google sign-in, server-enforced room capacity and roles, and a live spectator view. <br/><sub>THREE.JS · COLYSEUS · SUPABASE · NODE.JS</sub> |
+| <img src="assets/kingnjet.jpg" width="220" alt="KingNJet Rugs storefront" /> | **[KingNJet Rugs](https://www.kingnjet.com/)**<br/>Client e-commerce platform | A full-stack storefront and admin system for catalog, content, and configuration management, with OAuth, email, object storage, and search optimization. <br/><sub>NEXT.JS · EXPRESS · FIREBASE · CLOUDINARY</sub> |
+| <img src="assets/rightpick.jpg" width="220" alt="RightPick product graphic" /> | **[RightPick](https://github.com/hakkai-asf/RightPick)**<br/>Open-source browser extension | An AI answer assistant for visible Kahoot questions. It supports multiple providers and saved model presets, highlighting suggestions for the user to select. <br/><sub>JAVASCRIPT · CHROME EXTENSIONS · AI APIS</sub> |
+
+**Also building** — **Geomaru**, a Flutter location-sharing app using Firebase, MapLibre, and OpenStreetMap; and **SaanDugo**, an eGovPH Hackathon team project to help people find available blood and connect with facilities. I worked on its frontend.
+
+### 03 / THE TOOLKIT
+
+| Discipline | Tools I use |
+| :--- | :--- |
+| **Interfaces** | React · Next.js · TypeScript · JavaScript · Tailwind CSS · Three.js |
+| **Systems & data** | Node.js · Express · Colyseus · Firebase · Supabase |
+| **Mobile** | Flutter · React Native |
+| **Design & delivery** | Figma · Adobe Photoshop · Git · Vercel |
+
+### 04 / RECOGNITION
+
+| Year | Result |
+| :--- | :--- |
+| **2026** | **National Second Prize, Cloud Track**, 11th Huawei ICT Competition 2026–2027 Philippines, with NU Manila's Wizards Circle Team 2. [National University announcement](https://www.nu.edu.ph/nu-lipa/news/nu-manila-demonstrates-ict-excellence-with-three-national-awards-at-huawei) · [My post](https://www.linkedin.com/feed/update/urn:li:activity:7535231368537051136/) |
+| **2026** | **Top 10 finalist**, Zero Vector Ventures validation hackathon, with Team Syncra, from 20+ teams. [Team account on LinkedIn](https://www.linkedin.com/in/harry-nielsen-lagto-5a6776307/) |
+| **2024** | Senior high school **batch valedictorian**, ranked 1 of 400; **Best in System** for capstone. |
+| **2024–2026** | National University **Dean's Lister**, first and second year; **SM Foundation scholar**. |
+
+**Selected certificates** — Python Essentials 1 (Cisco Networking Academy, 2026) · Software Engineering (Saylor University, 2026) · Introduction to Modern Database Systems (Saylor University, 2026).
+
+### 05 / GITHUB, IN MOTION
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=hakkai-asf&theme=dark&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=BBBBBB&dates=999999" height="170" alt="GitHub contribution streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hakkai-asf&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=BBBBBB" height="170" alt="Most used languages in public GitHub repositories" />
+</p>
+
+<p align="center"><sub>THE WORK CONTINUES&nbsp;&nbsp; / &nbsp;&nbsp;<a href="mailto:harrylagto@gmail.com">LET'S BUILD SOMETHING</a></sub></p>

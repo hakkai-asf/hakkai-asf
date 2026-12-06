@@ -1,73 +1,90 @@
-<p align="center">
-  <img src="assets/hands-banner.gif" width="100%" alt="Animated monochrome halftone hands reaching toward each other" />
-</p>
+<p align="center"><img src="assets/hands-banner.gif" width="100%" alt="The supplied halftone hands artwork, subtly animated" /></p>
 
-<p align="center"><sub>HARRY NIELSEN M. LAGTO&nbsp;&nbsp; / &nbsp;&nbsp;FULL-STACK DEVELOPER&nbsp;&nbsp; / &nbsp;&nbsp;MANILA, PH</sub></p>
+<p align="center"><sub>HARRY NIELSEN M. LAGTO &nbsp; / &nbsp; FULL-STACK DEVELOPER &nbsp; / &nbsp; MANILA, PHILIPPINES</sub></p>
 
-<h1 align="center">Ideas, built to work.</h1>
+<h1 align="center">Design is how it feels.<br/>Engineering is how it holds.</h1>
 
-<p align="center">
-  I build useful digital products with a designer's eye and an engineer's attention to the details beneath the surface.
-</p>
+<p align="center">I build digital products where the interface and the system behind it receive equal attention.</p>
 
-<p align="center">
-  <a href="https://hakkai-menu.vercel.app/">PORTFOLIO</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/harry-nielsen-lagto-5a6776307/">LINKEDIN</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:harrylagto@gmail.com">EMAIL</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/hakkai-asf?tab=repositories">GITHUB</a>
-</p>
+<p align="center"><a href="https://hakkai-menu.vercel.app/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/harry-nielsen-lagto-5a6776307/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:harrylagto@gmail.com">Email</a></p>
 
----
+<br/>
 
-### 01 / ABOUT
+## 01 / THE PERSON
 
-<table>
-  <tr>
-    <td width="72%" valign="top">
-      I'm Harry, a full-stack developer and Syncra co-founder studying Information Technology at National University, specializing in mobile and web development. I work across product design, frontend, backend, and real-time systems—from the first interaction to the infrastructure that makes it reliable.<br/><br/>
-      My background in multimedia and layout design shapes how I build: considered interfaces, clear flows, and practical software for real people. Currently exploring the intersection of immersive web experiences, mobile products, and AI-assisted tools.
-    </td>
-    <td width="28%" align="center" valign="middle">
-      <img src="assets/binary-mark.gif" width="190" alt="Animated monochrome binary sculpture" />
-    </td>
-  </tr>
-</table>
+<img align="right" src="assets/binary-mark.gif" width="180" alt="The supplied binary artwork, subtly animated" />
 
-### 02 / SELECTED WORK
+I'm Harry, a full-stack developer, Syncra co-founder, and Information Technology student at National University, specializing in mobile and web development. I work from product design through frontend, backend, and real-time architecture.
 
-|  | Project | What I built |
-| :--- | :--- | :--- |
-| <img src="assets/klase.jpg" width="220" alt="Klase classroom landing page" /> | **[Klase](https://klase-room.vercel.app/)**<br/>3D multiplayer classroom | A browser-based classroom with customizable avatars, real-time movement, proximity chat, Google sign-in, server-enforced room capacity and roles, and a live spectator view. <br/><sub>THREE.JS · COLYSEUS · SUPABASE · NODE.JS</sub> |
-| <img src="assets/kingnjet.jpg" width="220" alt="KingNJet Rugs storefront" /> | **[KingNJet Rugs](https://www.kingnjet.com/)**<br/>Client e-commerce platform | A full-stack storefront and admin system for catalog, content, and configuration management, with OAuth, email, object storage, and search optimization. <br/><sub>NEXT.JS · EXPRESS · FIREBASE · CLOUDINARY</sub> |
-| <img src="assets/rightpick.jpg" width="220" alt="RightPick product graphic" /> | **[RightPick](https://github.com/hakkai-asf/RightPick)**<br/>Open-source browser extension | An AI answer assistant for visible Kahoot questions. It supports multiple providers and saved model presets, highlighting suggestions for the user to select. <br/><sub>JAVASCRIPT · CHROME EXTENSIONS · AI APIS</sub> |
+My earlier work in multimedia editing and layout design informs how I build: considered interfaces, clear flows, and reliable software that people can actually use. I enjoy projects that cross disciplines, especially immersive web experiences, mobile products, and practical AI tools.
 
-**Also building** — **Geomaru**, a Flutter location-sharing app using Firebase, MapLibre, and OpenStreetMap; and **SaanDugo**, an eGovPH Hackathon team project to help people find available blood and connect with facilities. I worked on its frontend.
+<br clear="right"/>
 
-### 03 / THE TOOLKIT
+## 02 / SELECTED WORK
 
-| Discipline | Tools I use |
-| :--- | :--- |
-| **Interfaces** | React · Next.js · TypeScript · JavaScript · Tailwind CSS · Three.js |
-| **Systems & data** | Node.js · Express · Colyseus · Firebase · Supabase |
-| **Mobile** | Flutter · React Native |
-| **Design & delivery** | Figma · Adobe Photoshop · Git · Vercel |
+<p><sub>FOUR PRODUCTS &nbsp; / &nbsp; REAL USERS, REAL SYSTEMS</sub></p>
 
-### 04 / RECOGNITION
+<p align="center"><a href="https://klase-room.vercel.app/"><img src="assets/project-klase.png" width="49%" alt="Klase: real-time 3D classroom with shared rooms, avatars and proximity chat" /></a> <a href="https://www.kingnjet.com/"><img src="assets/project-kingnjet.png" width="49%" alt="KingNJet: client commerce platform with storefront and administrative tools" /></a></p>
 
-| Year | Result |
-| :--- | :--- |
-| **2026** | **National Second Prize, Cloud Track**, 11th Huawei ICT Competition 2026–2027 Philippines, with NU Manila's Wizards Circle Team 2. [National University announcement](https://www.nu.edu.ph/nu-lipa/news/nu-manila-demonstrates-ict-excellence-with-three-national-awards-at-huawei) · [My post](https://www.linkedin.com/feed/update/urn:li:activity:7535231368537051136/) |
-| **2026** | **Top 10 finalist**, Zero Vector Ventures validation hackathon, with Team Syncra, from 20+ teams. [Team account on LinkedIn](https://www.linkedin.com/in/harry-nielsen-lagto-5a6776307/) |
-| **2024** | Senior high school **batch valedictorian**, ranked 1 of 400; **Best in System** for capstone. |
-| **2024–2026** | National University **Dean's Lister**, first and second year; **SM Foundation scholar**. |
+**01 / [Klase](https://klase-room.vercel.app/)** — Browser-based 3D multiplayer classroom. I built customizable avatars, real-time movement and proximity chat, Google sign-in, server-enforced room capacity and roles, plus a live spectator view. `Three.js` `Colyseus` `Supabase` `Node.js`
 
-**Selected certificates** — Python Essentials 1 (Cisco Networking Academy, 2026) · Software Engineering (Saylor University, 2026) · Introduction to Modern Database Systems (Saylor University, 2026).
+**02 / [KingNJet Rugs](https://www.kingnjet.com/)** — Full-stack client commerce platform. I built the storefront and admin system for products, content, and site configuration, with authentication, email, object storage, and SEO work. `Next.js` `Express` `Firebase` `Cloudinary`
 
-### 05 / GITHUB, IN MOTION
+<p align="center"><a href="https://github.com/hakkai-asf/RightPick"><img src="assets/project-rightpick.png" width="49%" alt="RightPick: open-source AI browser extension with user-controlled suggestions" /></a> <img src="assets/project-geomaru.png" width="49%" alt="Geomaru: Flutter location-sharing app using Firebase and MapLibre; abstract graphic rather than a product screenshot" /></p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=hakkai-asf&theme=dark&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=BBBBBB&dates=999999" height="170" alt="GitHub contribution streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hakkai-asf&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=BBBBBB" height="170" alt="Most used languages in public GitHub repositories" />
-</p>
+**03 / [RightPick](https://github.com/hakkai-asf/RightPick)** — Open-source browser extension that suggests answers for visible Kahoot questions through a provider the user chooses. Suggestions are highlighted for the user to select; the extension supports saved model presets. `JavaScript` `Chrome Extensions` `AI APIs`
 
-<p align="center"><sub>THE WORK CONTINUES&nbsp;&nbsp; / &nbsp;&nbsp;<a href="mailto:harrylagto@gmail.com">LET'S BUILD SOMETHING</a></sub></p>
+**04 / Geomaru** — Cross-platform location-sharing app with live tracking and custom map styling. `Flutter` `Firebase` `MapLibre` `OpenStreetMap`
+
+<br/>
+
+## 03 / THE TOOLKIT
+
+<p><sub>A FOCUSED SET OF TOOLS, CHOSEN FOR THE PRODUCT</sub></p>
+
+**INTERFACES**<br/>
+<img alt="React" src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=white" /> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white" /> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=white" /> <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-111111?style=flat-square&logo=tailwindcss&logoColor=white" /> <img alt="Three.js" src="https://img.shields.io/badge/Three.js-111111?style=flat-square&logo=threedotjs&logoColor=white" />
+
+**SYSTEMS & DATA**<br/>
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=white" /> <img alt="Express" src="https://img.shields.io/badge/Express-111111?style=flat-square&logo=express&logoColor=white" /> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-111111?style=flat-square&logo=firebase&logoColor=white" /> <img alt="Supabase" src="https://img.shields.io/badge/Supabase-111111?style=flat-square&logo=supabase&logoColor=white" /> <img alt="Colyseus" src="https://img.shields.io/badge/Colyseus-111111?style=flat-square&logoColor=white" />
+
+**MOBILE & DESIGN**<br/>
+<img alt="Flutter" src="https://img.shields.io/badge/Flutter-111111?style=flat-square&logo=flutter&logoColor=white" /> <img alt="React Native" src="https://img.shields.io/badge/React_Native-111111?style=flat-square&logo=react&logoColor=white" /> <img alt="Figma" src="https://img.shields.io/badge/Figma-111111?style=flat-square&logo=figma&logoColor=white" /> <img alt="Photoshop" src="https://img.shields.io/badge/Photoshop-111111?style=flat-square&logo=adobephotoshop&logoColor=white" />
+
+<br/>
+
+## 04 / RECOGNITION
+
+**2026 / National Second Prize, Cloud Track** — 11th Huawei ICT Competition 2026–2027 Philippines, with NU Manila's Wizards Circle Team 2. [National University announcement](https://www.nu.edu.ph/nu-lipa/news/nu-manila-demonstrates-ict-excellence-with-three-national-awards-at-huawei) · [My post](https://www.linkedin.com/feed/update/urn:li:activity:7535231368537051136/)
+
+**2026 / Top 10 finalist** — Zero Vector Ventures validation hackathon with Team Syncra, from more than 20 teams. [My LinkedIn](https://www.linkedin.com/in/harry-nielsen-lagto-5a6776307/)
+
+**2026 / eGovPH Hackathon** — Frontend developer on SaanDugo, a team project helping people find blood availability and connect with facilities. [My LinkedIn](https://www.linkedin.com/in/harry-nielsen-lagto-5a6776307/)
+
+**2024 / Senior high school batch valedictorian** — Ranked 1 of 400, with a Best in System capstone award.
+
+**2024–2026 / National University Dean's Lister** — First and second year; SM Foundation scholar.
+
+<br/>
+
+## 05 / CERTIFICATES
+
+**Cisco Networking Academy** — Python Essentials 1, 2026<br/>
+**Saylor University** — Software Engineering, 2026<br/>
+**Saylor University** — Introduction to Modern Database Systems, 2026
+
+<br/>
+
+## 06 / THE RECORD
+
+<p><sub>GITHUB CONTRIBUTION HISTORY &nbsp; / &nbsp; LAST 12 MONTHS</sub></p>
+
+<p align="center"><img src="assets/commit-history.svg" width="100%" alt="Black and white GitHub history showing commits and other contributions over the past year" /></p>
+
+<p align="center"><img src="https://streak-stats.demolab.com?user=hakkai-asf&theme=dark&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=BBBBBB&dates=999999" width="62%" alt="Current GitHub contribution streak" /></p>
+
+<p><sub>MOST USED LANGUAGES &nbsp; / &nbsp; SHARE OF DETECTED CODE IN PUBLIC REPOSITORIES</sub></p>
+
+<p align="center"><img src="assets/languages.svg" width="100%" alt="Black and white language chart showing percentages of detected code in public repositories" /></p>
+
+<p align="center"><sub>THE WORK CONTINUES &nbsp; / &nbsp; <a href="mailto:harrylagto@gmail.com">LET'S BUILD SOMETHING</a></sub></p>

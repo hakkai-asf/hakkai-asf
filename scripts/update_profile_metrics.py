@@ -98,4 +98,44 @@ for weekday, label in [(1, "M"), (3, "W"), (5, "F")]:
 pieces.append(txt(44, 274, f"GitHub contributions include commits and other activity · updated {datetime.now(timezone.utc):%d %b %Y} UTC", 13, "#858585"))
 pieces.append("</svg>")
 (ASSETS / "commit-history.svg").write_text("\n".join(pieces), encoding="utf-8")
-print(f"Updated language index ({len(repos)} repos) and contribution history ({total_contributions} contributions)")
+
+first_monday = (datetime.now(timezone.utc).date() - timedelta(days=datetime.now(timezone.utc).date().weekday())) - timedelta(weeks=25)
+since = datetime.combine(first_monday, datetime.min.time(), tzinfo=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+weekly_commits = Counter()
+for repo in repos:
+    page = 1
+    while True:
+        commits = api(f"https://api.github.com/repos/{repo['full_name']}/commits", {"author": USER, "since": since, "per_page": 100, "page": page})
+        if not isinstance(commits, list):
+            raise RuntimeError(f"Invalid commit response for {repo['full_name']}")
+        for commit in commits:
+            commit_date = datetime.fromisoformat(commit["commit"]["author"]["date"].replace("Z", "+00:00")).date()
+            monday = commit_date - timedelta(days=commit_date.weekday())
+            if monday >= first_monday:
+                weekly_commits[monday] += 1
+        if len(commits) < 100:
+            break
+        page += 1
+
+weeks = [first_monday + timedelta(weeks=i) for i in range(26)]
+counts = [weekly_commits[week] for week in weeks]
+total_commits = sum(counts)
+maximum = max(1, max(counts))
+w, h = 940, 270
+pieces = svg_start(w, h, "Authored public commits by week over the last 26 weeks")
+pieces += [txt(44, 55, "PUBLIC COMMITS", 26, weight="bold"), txt(896, 55, f"{total_commits} COMMITS / 26 WEEKS", 17, "#c9c9c9", anchor="end")]
+pieces.append('<line x1="44" y1="211" x2="896" y2="211" stroke="#444444" stroke-width="1"/>')
+step = 852 / 26
+for i, (week, count) in enumerate(zip(weeks, counts)):
+    x = 44 + step * i + 4
+    bar_h = 105 * count / maximum
+    pieces.append(f'<rect x="{x:.2f}" y="{211-bar_h:.2f}" width="{step-8:.2f}" height="{max(1,bar_h):.2f}" fill="{("#ffffff" if count else "#262626")}"/>')
+    if count:
+        pieces.append(txt(round(x+(step-8)/2,2), round(202-bar_h,2), count, 11, "#bbbbbb", anchor="middle"))
+    if i == 0 or week.month != weeks[i-1].month:
+        pieces.append(txt(round(x,2), 233, week.strftime("%b").upper(), 13, "#9a9a9a"))
+pieces.append(txt(44, 260, "Authored commits in owned public repositories · refreshed weekly", 13, "#858585"))
+pieces.append("</svg>")
+(ASSETS / "public-commits.svg").write_text("\n".join(pieces), encoding="utf-8")
+
+print(f"Updated {len(repos)}-repo language index, {total_contributions} contributions, {total_commits} public commits")

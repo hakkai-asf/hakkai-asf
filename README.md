@@ -81,6 +81,10 @@ My earlier work in multimedia editing and layout design informs how I build: con
 
 <p align="center"><img src="assets/commit-history.svg" width="100%" alt="Black and white GitHub history showing commits and other contributions over the past year" /></p>
 
+<p><sub>PUBLIC COMMITS &nbsp; / &nbsp; LAST 26 WEEKS</sub></p>
+
+<p align="center"><img src="assets/public-commits.svg" width="100%" alt="Black and white weekly public commit history" /></p>
+
 <p align="center"><img src="https://streak-stats.demolab.com?user=hakkai-asf&theme=dark&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=BBBBBB&dates=999999" width="62%" alt="Current GitHub contribution streak" /></p>
 
 <p><sub>MOST USED LANGUAGES &nbsp; / &nbsp; SHARE OF DETECTED CODE IN PUBLIC REPOSITORIES</sub></p>

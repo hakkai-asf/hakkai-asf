@@ -1,7 +1,7 @@
 """Refresh transparent contribution and language graphics for the profile."""
 
 from collections import Counter
-from datetime import date, datetime, timezone
+from datetime import date, timedelta
 from html import escape, unescape
 from pathlib import Path
 from urllib.parse import urlencode
@@ -79,45 +79,44 @@ save("languages.svg", parts)
 url = f"https://github.com/users/{USER}/contributions"
 with urlopen(Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=30) as response:
     html = response.read().decode("utf-8")
-pattern = re.compile(r'<td[^>]*data-date="(\d{4}-\d{2}-\d{2})"[^>]*data-level="\d"[^>]*></td>\s*<tool-tip[^>]*>(.*?)</tool-tip>', re.S)
+pattern = re.compile(r'<td[^>]*data-date="(\d{4}-\d{2}-\d{2})"[^>]*data-level="(\d)"[^>]*></td>\s*<tool-tip[^>]*>(.*?)</tool-tip>', re.S)
 days = []
-for day, tip in pattern.findall(html):
+for day, level, tip in pattern.findall(html):
     label = unescape(re.sub(r"<[^>]+>", "", tip))
     match = re.search(r"(\d+) contributions?", label)
-    days.append((date.fromisoformat(day), int(match.group(1)) if match else 0))
+    days.append((date.fromisoformat(day), int(level), int(match.group(1)) if match else 0))
 if len(days) < 350:
     raise RuntimeError("Contribution calendar was incomplete; keeping existing graphic")
 
-# Twelve consecutive calendar months, including the current partial month.
-today = datetime.now(timezone.utc).date()
-months = []
-for offset in range(11, -1, -1):
-    year = today.year + (today.month - 1 - offset) // 12
-    month = (today.month - 1 - offset) % 12 + 1
-    months.append((year, month))
-monthly = Counter()
-for day, count in days:
-    monthly[(day.year, day.month)] += count
-values = [monthly[key] for key in months]
-maximum = max(1, max(values))
-w, h = 760, 214
-parts = start(w, h, "GitHub contribution line graph for the last twelve calendar months")
-parts.append(txt(0, 18, "CONTRIBUTION GRAPH", 13, "#a0a0a0", "bold"))
-parts.append(txt(w, 18, f"{sum(values):,} CONTRIBUTIONS", 11, "#a0a0a0", anchor="end"))
-for fraction in (0, .5, 1):
-    y = 165 - 120 * fraction
-    parts.append(f'<line x1="18" y1="{y:.1f}" x2="750" y2="{y:.1f}" stroke="#777777" stroke-opacity=".22" stroke-width="1"/>')
-points = []
-for i, ((year, month), value) in enumerate(zip(months, values)):
-    x = 18 + i * 732 / 11
-    y = 165 - 120 * value / maximum
-    points.append((x, y))
-    parts.append(txt(f"{x:.1f}", 194, date(year, month, 1).strftime("%b").upper(), 10, "#8e8e8e", anchor="middle"))
-coords = " ".join(f"{x:.1f},{y:.1f}" for x, y in points)
-parts.append(f'<polyline points="{coords}" fill="none" stroke="#121212" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>')
-parts.append(f'<polyline points="{coords}" fill="none" stroke="#f4f4f4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>')
-for x, y in points:
-    parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="#f4f4f4" stroke="#121212" stroke-width="1.5"/>')
-save("commit-history.svg", parts)
+days.sort()
+first_sunday = days[0][0] - timedelta(days=(days[0][0].weekday() + 1) % 7)
+total_contributions = sum(count for _, _, count in days)
 
-print(f"Updated {len(repos)}-repo language index and {sum(values)} monthly contributions")
+
+def contribution_grid(name, palette, foreground, muted):
+    parts = start(760, 163, "GitHub contribution calendar for the last year")
+    parts.append(txt(0, 17, "GITHUB CONTRIBUTIONS", 13, foreground, "bold"))
+    parts.append(txt(760, 17, f"{total_contributions:,} IN THE LAST YEAR", 11, muted, anchor="end"))
+    seen_months = set()
+    for day, level, _ in days:
+        week = (day - first_sunday).days // 7
+        weekday = (day.weekday() + 1) % 7
+        x, y = 48 + week * 13.1, 50 + weekday * 14
+        parts.append(f'<rect x="{x:.1f}" y="{y}" width="10" height="10" rx="1.5" fill="{palette[level]}"/>')
+        key = (day.year, day.month)
+        if day.day <= 7 and key not in seen_months:
+            parts.append(txt(f"{x:.1f}", 42, day.strftime("%b").upper(), 10, muted))
+            seen_months.add(key)
+    for weekday, label in ((1, "MON"), (3, "WED"), (5, "FRI")):
+        parts.append(txt(0, 59 + weekday * 14, label, 9, muted))
+    save(name, parts)
+
+
+contribution_grid("commit-history.svg",
+                  ["#272727", "#4c4c4c", "#797979", "#b5b5b5", "#f5f5f5"],
+                  "#e8e8e8", "#9b9b9b")
+contribution_grid("commit-history-light.svg",
+                  ["#e5e5e5", "#c6c6c6", "#999999", "#666666", "#202020"],
+                  "#222222", "#666666")
+
+print(f"Updated {len(repos)}-repo language index and {total_contributions} contributions")

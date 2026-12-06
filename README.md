@@ -40,7 +40,11 @@ I’m also part of **Syncra**, a startup where I bring that same care to early-s
 
 <h3>At Syncra</h3>
 
-<img align="right" src="assets/syncra-sticker.png" width="134" alt="Syncra's black-and-white sticker logo" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/syncra-sticker-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/syncra-sticker-light.png" />
+  <img align="right" src="assets/syncra-sticker-light.png" width="134" alt="Syncra's transparent monochrome logo" />
+</picture>
 
 I’m part of **Syncra**, a startup building from ideas toward useful software. My role brings together product thinking, interface design, and full-stack development.
 
@@ -50,16 +54,13 @@ This is where I’m applying what I learn from shipping products with real peopl
 
 <h3>Toolkit</h3>
 
-<p><sub>THE TOOLS I REACH FOR MOST</sub></p>
+<p align="center"><sub>THE TOOLS I REACH FOR MOST</sub></p>
 
-**Interfaces**<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,threejs&theme=dark" height="58" alt="React, Next.js, TypeScript, Tailwind CSS and Three.js" />
+<p align="center"><strong>INTERFACES</strong><br/><br/><img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,threejs&theme=dark" height="64" alt="React, Next.js, TypeScript, Tailwind CSS and Three.js" /></p>
 
-**Systems & data**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,firebase,supabase,postgres&theme=dark" height="58" alt="Node.js, Express, Firebase, Supabase and PostgreSQL" /> &nbsp; Colyseus
+<p align="center"><strong>SYSTEMS &amp; DATA</strong><br/><br/><img src="https://skillicons.dev/icons?i=nodejs,express,firebase,supabase,postgres&theme=dark" height="64" alt="Node.js, Express, Firebase, Supabase and PostgreSQL" /></p>
 
-**Mobile & design**<br/>
-<img src="https://skillicons.dev/icons?i=flutter,figma,ps&theme=dark" height="58" alt="Flutter, Figma and Photoshop" /> &nbsp; React Native
+<p align="center"><strong>MOBILE &amp; DESIGN</strong><br/><br/><img src="https://skillicons.dev/icons?i=flutter,dart,react,figma,ps&theme=dark" height="64" alt="Flutter, Dart, React Native, Figma and Photoshop" /></p>
 
 <br/>
 
@@ -84,7 +85,7 @@ First and second year.
 
 <h3>GitHub activity</h3>
 
-<p align="center"><img src="assets/commit-history.svg" width="100%" alt="Monochrome line graph of GitHub contributions across twelve months" /></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/commit-history-light.svg" /><img src="assets/commit-history.svg" width="100%" alt="Black and white GitHub contribution grid for the last year" /></picture></p>
 
 <p align="center"><img src="https://streak-stats.demolab.com?user=hakkai-asf&theme=dark&hide_border=true&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=BBBBBB&dates=999999" width="61%" alt="Current GitHub contribution streak" /></p>
 

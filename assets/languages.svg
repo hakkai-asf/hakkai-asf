@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 137" role="img" aria-label="Most used languages by code bytes in public repositories">
 <text x="0" y="18" fill="#a0a0a0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" text-anchor="start">LANGUAGES</text>
 <text x="760" y="18" fill="#858585" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="normal" text-anchor="end">PUBLIC REPOSITORIES / CODE BYTES</text>
-<rect x="0.00" y="32" width="318.80" height="7" fill="#ffffff"/>
-<rect x="318.80" y="32" width="250.23" height="7" fill="#c9c9c9"/>
-<rect x="569.03" y="32" width="114.51" height="7" fill="#999999"/>
-<rect x="683.55" y="32" width="21.00" height="7" fill="#707070"/>
-<rect x="704.55" y="32" width="20.90" height="7" fill="#505050"/>
-<rect x="725.45" y="32" width="34.55" height="7" fill="#303030"/>
+<rect x="0.00" y="32" width="319.19" height="7" fill="#ffffff"/>
+<rect x="319.19" y="32" width="250.53" height="7" fill="#c9c9c9"/>
+<rect x="569.73" y="32" width="113.73" height="7" fill="#999999"/>
+<rect x="683.46" y="32" width="21.02" height="7" fill="#707070"/>
+<rect x="704.48" y="32" width="20.93" height="7" fill="#505050"/>
+<rect x="725.41" y="32" width="34.59" height="7" fill="#303030"/>
 <circle cx="4" cy="66" r="4" fill="#ffffff"/>
 <text x="16" y="70" fill="#b4b4b4" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="bold" text-anchor="start">JAVASCRIPT</text>
-<text x="228" y="70" fill="#b4b4b4" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="normal" text-anchor="end">41.9%</text>
+<text x="228" y="70" fill="#b4b4b4" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="normal" text-anchor="end">42.0%</text>
 <circle cx="264" cy="66" r="4" fill="#c9c9c9"/>
 <text x="276" y="70" fill="#b4b4b4" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="bold" text-anchor="start">TYPESCRIPT</text>
-<text x="488" y="70" fill="#b4b4b4" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="normal" text-anchor="end">32.9%</text>
+<text x="488" y="70" fill="#b4b4b4" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="normal" text-anchor="end">33.0%</text>
 <circle cx="524" cy="66" r="4" fill="#999999"/>
 <text x="536" y="70" fill="#b4b4b4" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="bold" text-anchor="start">PYTHON</text>
-<text x="748" y="70" fill="#b4b4b4" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="normal" text-anchor="end">15.1%</text>
+<text x="748" y="70" fill="#b4b4b4" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="normal" text-anchor="end">15.0%</text>
 <circle cx="4" cy="104" r="4" fill="#707070"/>
 <text x="16" y="108" fill="#b4b4b4" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="bold" text-anchor="start">CSS</text>
 <text x="228" y="108" fill="#b4b4b4" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="normal" text-anchor="end">2.8%</text>
@@ -24,5 +24,5 @@
 <text x="488" y="108" fill="#b4b4b4" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="normal" text-anchor="end">2.8%</text>
 <circle cx="524" cy="104" r="4" fill="#303030"/>
 <text x="536" y="108" fill="#b4b4b4" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="bold" text-anchor="start">OTHER</text>
-<text x="748" y="108" fill="#b4b4b4" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="normal" text-anchor="end">4.5%</text>
+<text x="748" y="108" fill="#b4b4b4" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="normal" text-anchor="end">4.6%</text>
 </svg>

@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hands-banner.gif" width="100%" alt="Animated ASCII hands reaching toward each other" /></p>
+<p align="center"><img src="assets/hands-transparent.gif" width="100%" alt="Animated ASCII hands reaching toward each other" /></p>
 
 <p align="center"><sub>HARRY NIELSEN M. LAGTO &nbsp; / &nbsp; FULL-STACK DEVELOPER &nbsp; / &nbsp; MANILA, PHILIPPINES</sub></p>
 
@@ -12,7 +12,7 @@
 
 <h3>About me</h3>
 
-<img align="left" src="assets/binary-mark.gif" width="205" alt="Animated monochrome ASCII star" />
+<img align="left" src="assets/ascii-star-transparent.gif" width="205" alt="Animated monochrome ASCII star" />
 
 I'm Harry, a full-stack developer and Information Technology student at National University, specializing in mobile and web development. I work from product design through frontend, backend, and real-time architecture.
 
@@ -85,7 +85,7 @@ First and second year.
 
 <h3>GitHub activity</h3>
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/commit-history-light.svg" /><img src="assets/commit-history.svg" width="100%" alt="Black and white GitHub contribution grid for the last year" /></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/contribution-grid-light.svg" /><img src="assets/contribution-grid-dark.svg" width="100%" alt="Black and white GitHub contribution grid for the last year" /></picture></p>
 
 <p align="center"><img src="https://streak-stats.demolab.com?user=hakkai-asf&theme=dark&hide_border=true&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=BBBBBB&dates=999999" width="61%" alt="Current GitHub contribution streak" /></p>
 

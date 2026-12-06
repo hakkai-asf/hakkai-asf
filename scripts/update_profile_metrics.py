@@ -112,10 +112,10 @@ def contribution_grid(name, palette, foreground, muted):
     save(name, parts)
 
 
-contribution_grid("commit-history.svg",
+contribution_grid("contribution-grid-dark.svg",
                   ["#272727", "#4c4c4c", "#797979", "#b5b5b5", "#f5f5f5"],
                   "#e8e8e8", "#9b9b9b")
-contribution_grid("commit-history-light.svg",
+contribution_grid("contribution-grid-light.svg",
                   ["#e5e5e5", "#c6c6c6", "#999999", "#666666", "#202020"],
                   "#222222", "#666666")
 

@@ -30,26 +30,25 @@ My work includes a shared 3D classroom, a custom storefront, and an open-source 
 
 <p><picture><source media="(prefers-color-scheme: light)" srcset="assets/syncra-glyph-ink.png"><img align="right" src="assets/syncra-glyph-white.png" width="34%" alt="Syncra’s interlocking mark"></picture></p>
 
-<sub>STARTUP</sub>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-syncra-editorial-light.png"><img src="assets/profile-syncra-editorial-dark.png" width="55%" alt="Startup · At Syncra"></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/editorial-syncra-light.png"><img src="assets/editorial-syncra-dark.png" width="55%" alt="At Syncra"></picture></p>
-
-I’m part of **Syncra**, where I work across product design and full-stack development.
+At **Syncra**, I work across product design and full-stack development, bringing interface decisions through to implementation.
 
 <br clear="right">
 
 <a name="toolkit"></a>
 <p><picture><source media="(prefers-color-scheme: light)" srcset="assets/editorial-toolkit-light.png"><img src="assets/editorial-toolkit-dark.png" width="88%" alt="The toolkit"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-toolkit-light.svg"><img src="assets/profile-toolkit-dark.svg" width="96%" alt="Interfaces: React, Next.js, TypeScript, Tailwind CSS, Three.js. Systems and data: Node.js, Express, Firebase, Supabase, PostgreSQL. Mobile and design: Flutter, Dart, React Native, Figma, Photoshop."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-toolkit-editorial-light.svg"><img src="assets/profile-toolkit-editorial-dark.svg" width="96%" alt="Interfaces: React, Next.js, TypeScript, Tailwind CSS, Three.js. Systems and data: Node.js, Express, Firebase, Supabase, PostgreSQL. Mobile and design: Flutter, Dart, React Native, Figma, Photoshop."></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: light)" srcset="assets/editorial-recognition-light.png"><img src="assets/editorial-recognition-dark.png" width="88%" alt="Recognition"></picture></p>
 
-**National Second Prize · [Huawei ICT Competition ↗](https://www.nu.edu.ph/nu-lipa/news/nu-manila-demonstrates-ict-excellence-with-three-national-awards-at-huawei)**<br>
-Cloud Track, Philippines · NU Manila Wizards Circle Team 2
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-recognition-prize-light.png"><img src="assets/profile-recognition-prize-dark.png" width="73%" alt="National Second Prize"></picture><br>
+<strong><a href="https://www.nu.edu.ph/nu-lipa/news/nu-manila-demonstrates-ict-excellence-with-three-national-awards-at-huawei">Huawei ICT Competition ↗</a></strong><br>
+<sub>Cloud Track, Philippines · NU Manila Wizards Circle Team 2</sub></p>
 
-**Zero Vector Ventures** · Top 10 finalist with Team Syncra<br>
-**eGovPH Hackathon** · Frontend development for SaanDugo<br>
+**Top 10 finalist** · Zero Vector Ventures validation hackathon with Team Syncra<br>
+**SaanDugo** · Frontend development at the eGovPH Hackathon<br>
 **Batch valedictorian** · Best in System capstone award<br>
 **Dean’s Lister** · National University · SM Foundation scholar
 

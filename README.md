@@ -28,27 +28,28 @@ My work includes a shared 3D classroom, a custom storefront, and an open-source 
 
 <br>
 
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/syncra-glyph-ink.png"><img align="right" src="assets/syncra-glyph-white.png" width="34%" alt="Syncra’s interlocking mark"></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-startup-bold-light.png"><img src="assets/profile-startup-bold-dark.png" width="100%" alt="Startup · Syncra · Product design and full-stack development"></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-syncra-editorial-light.png"><img src="assets/profile-syncra-editorial-dark.png" width="55%" alt="Startup · At Syncra"></picture></p>
+I’m part of the Syncra team, where I carry interface decisions through to implementation.
 
-At **Syncra**, I work across product design and full-stack development, bringing interface decisions through to implementation.
-
-<br clear="right">
+<br>
 
 <a name="toolkit"></a>
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/editorial-toolkit-light.png"><img src="assets/editorial-toolkit-dark.png" width="88%" alt="The toolkit"></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-toolkit-title-bold-light.png"><img src="assets/profile-toolkit-title-bold-dark.png" width="100%" alt="Toolkit"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-toolkit-editorial-light.svg"><img src="assets/profile-toolkit-editorial-dark.svg" width="96%" alt="Interfaces: React, Next.js, TypeScript, Tailwind CSS, Three.js. Systems and data: Node.js, Express, Firebase, Supabase, PostgreSQL. Mobile and design: Flutter, Dart, React Native, Figma, Photoshop."></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-toolkit-labels-bold-light.svg"><img src="assets/profile-toolkit-labels-bold-dark.svg" width="100%" alt="Interfaces: React, Next.js, TypeScript, Tailwind CSS, Three.js. Systems and data: Node.js, Express, Firebase, Supabase, PostgreSQL. Mobile and design: Flutter, Dart, React Native, Figma, Photoshop."></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/editorial-recognition-light.png"><img src="assets/editorial-recognition-dark.png" width="88%" alt="Recognition"></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-recognition-title-bold-light.png"><img src="assets/profile-recognition-title-bold-dark.png" width="100%" alt="Recognition"></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-recognition-prize-light.png"><img src="assets/profile-recognition-prize-dark.png" width="73%" alt="National Second Prize"></picture><br>
-<strong><a href="https://www.nu.edu.ph/nu-lipa/news/nu-manila-demonstrates-ict-excellence-with-three-national-awards-at-huawei">Huawei ICT Competition ↗</a></strong><br>
-<sub>Cloud Track, Philippines · NU Manila Wizards Circle Team 2</sub></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-award-bold-light.png"><img src="assets/profile-award-bold-dark.png" width="100%" alt="Huawei ICT Competition · National Second Prize"></picture><br>
+Cloud Track, Philippines · NU Manila Wizards Circle Team 2<br>
+<sub><a href="https://www.nu.edu.ph/nu-lipa/news/nu-manila-demonstrates-ict-excellence-with-three-national-awards-at-huawei">UNIVERSITY ANNOUNCEMENT ↗</a></sub></p>
 
+<sub><strong>COMPETITIONS</strong></sub><br>
 **Top 10 finalist** · Zero Vector Ventures validation hackathon with Team Syncra<br>
-**SaanDugo** · Frontend development at the eGovPH Hackathon<br>
+**SaanDugo** · Frontend development at the eGovPH Hackathon
+
+<sub><strong>ACADEMIC HONORS</strong></sub><br>
 **Batch valedictorian** · Best in System capstone award<br>
 **Dean’s Lister** · National University · SM Foundation scholar
 

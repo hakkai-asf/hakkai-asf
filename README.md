@@ -1,94 +1,91 @@
-<p align="center"><img src="assets/hands-transparent.gif" width="100%" alt="Animated ASCII hands reaching toward each other" /></p>
+<p><sub><strong>@hakkai-asf</strong> &nbsp; · &nbsp; <a href="#work">Work</a> &nbsp; / &nbsp; <a href="#toolkit">Toolkit</a> &nbsp; / &nbsp; <a href="#activity">Activity</a></sub></p>
 
-<p align="center"><sub>HARRY NIELSEN M. LAGTO &nbsp; / &nbsp; FULL-STACK DEVELOPER &nbsp; / &nbsp; MANILA, PHILIPPINES</sub></p>
+<p><img src="assets/hands-transparent.gif" width="100%" alt="Animated ASCII hands reaching toward one another"></p>
 
-<h3 align="center">Design is how it feels.<br/>Engineering is how it holds.</h3>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/editorial-name-light.png"><img src="assets/editorial-name-dark.png" width="100%" alt="Harry Lagto"></picture></p>
 
-<p align="center">I build digital products where the interface and the system behind it receive equal attention.</p>
+<p><strong>Full-stack developer</strong><br>
+Manila, Philippines</p>
 
-<p align="center"><a href="https://hakkai-menu.vercel.app/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/harry-nielsen-lagto-5a6776307/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:harrylagto@gmail.com">Email</a></p>
+<p><sub><a href="https://hakkai-menu.vercel.app/">PORTFOLIO ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/harry-nielsen-lagto-5a6776307/">LINKEDIN ↗</a></sub></p>
 
-<br/>
+<br>
 
-<h3>About me</h3>
+<p><img align="left" src="assets/ascii-star-transparent.gif" width="39%" alt="Animated monochrome ASCII star"><picture><source media="(prefers-color-scheme: light)" srcset="assets/editorial-about-light.png"><img src="assets/editorial-about-dark.png" width="55%" alt="About me"></picture></p>
 
-<img align="left" src="assets/ascii-star-transparent.gif" width="285" alt="Animated monochrome ASCII star" />
+**I build for the web and mobile, from the interface to the systems underneath.**
 
-I'm Harry, a full-stack developer and Information Technology student at National University, specializing in mobile and web development. I work from product design through frontend, backend, and real-time architecture.
+I’m an Information Technology student at National University in Manila. My background in multimedia and layout design shapes how I build software, especially when the work involves real-time interaction.
 
-My background in multimedia editing and layout design shapes the way I build: considered interfaces, clear flows, and reliable software people can actually use. I enjoy work that crosses disciplines, especially immersive web experiences, mobile products, and practical AI tools.
+<br clear="left">
 
-I’m also part of **Syncra**, a startup where I bring that same care to early-stage products.
+<a name="work"></a>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/editorial-work-light.png"><img src="assets/editorial-work-dark.png" width="100%" alt="Selected work"></picture></p>
 
-<br clear="left"/>
+<p><a href="https://klase-room.vercel.app/"><img src="assets/project-klase.png" width="54%" alt="Klase 3D classroom landing page"></a> <a href="https://www.kingnjet.com/"><img src="assets/project-kingnjet.png" width="43%" alt="KingNJet Rugs storefront"></a></p>
 
-<h3>Selected work</h3>
+<sub>INTERACTIVE / EDUCATION</sub><br>
+**[Klase ↗](https://klase-room.vercel.app/)** · A browser-based 3D classroom with avatars, live movement, and proximity chat.<br>
+<sub>Three.js · Colyseus · Supabase</sub>
 
-<p><sub>PRODUCTS BUILT FOR THE WEB AND BEYOND</sub></p>
+<sub>COMMERCE / CLIENT WORK</sub><br>
+**[KingNJet Rugs ↗](https://www.kingnjet.com/)** · A custom storefront with tools to manage products and site content.<br>
+<sub>Next.js · Express · Firebase</sub>
 
-<p align="center"><a href="https://klase-room.vercel.app/"><img src="assets/project-klase.png" width="49%" alt="Klase, a colorful interactive 3D classroom landing page" /></a> <a href="https://www.kingnjet.com/"><img src="assets/project-kingnjet.png" width="49%" alt="KingNJet Rugs, a richly detailed commerce storefront" /></a></p>
+<br>
 
-**[Klase ↗](https://klase-room.vercel.app/)** &nbsp; A browser-based 3D multiplayer classroom with customizable avatars, real-time movement, proximity chat, Google sign-in, server-enforced room capacity and roles, and a live spectator view. `Three.js · Colyseus · Supabase`
+<a href="https://github.com/hakkai-asf/RightPick"><img align="left" src="assets/project-rightpick.png" width="44%" alt="RightPick artwork"></a>
 
-**[KingNJet Rugs ↗](https://www.kingnjet.com/)** &nbsp; A client commerce platform with storefront and admin tools for products, content, and site configuration. Built with authentication, email, object storage, and SEO in mind. `Next.js · Express · Firebase`
+<sub>OPEN SOURCE / BROWSER EXTENSION</sub><br>
+**[RightPick ↗](https://github.com/hakkai-asf/RightPick)** · A browser extension for AI suggestions with a choice of provider and saved model presets.<br>
+<sub>JavaScript · Chrome Extensions · AI APIs</sub>
 
-<p align="center"><a href="https://github.com/hakkai-asf/RightPick"><img src="assets/project-rightpick.png" width="75%" alt="RightPick, an AI-assisted browser extension" /></a></p>
+<br clear="left">
+<br>
 
-**[RightPick ↗](https://github.com/hakkai-asf/RightPick)** &nbsp; An open-source browser extension that suggests answers for visible Kahoot questions through a provider the user chooses. Suggestions are highlighted for the user to select, with saved model presets. `JavaScript · Chrome Extensions · AI APIs`
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/syncra-glyph-ink.png"><img align="right" src="assets/syncra-glyph-white.png" width="36%" alt="Syncra’s interlocking mark"></picture></p>
 
-<br/>
+<sub>STARTUP</sub>
 
-<h3>At Syncra</h3>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/editorial-syncra-light.png"><img src="assets/editorial-syncra-dark.png" width="58%" alt="At Syncra"></picture></p>
 
-<img align="right" src="assets/syncra-mark-transparent.png" width="130" alt="Syncra's transparent black-and-white mark" />
+I’m part of **Syncra**, where I work across product design and full-stack development.
 
-I’m part of **Syncra**, a startup building from ideas toward useful software. My role brings together product thinking, interface design, and full-stack development.
+<br clear="right">
 
-This is where I’m applying what I learn from shipping products with real people and real constraints.
+<a name="toolkit"></a>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/editorial-toolkit-light.png"><img src="assets/editorial-toolkit-dark.png" width="100%" alt="The toolkit"></picture></p>
 
-<br clear="right"/>
+<p><sub>INTERFACES</sub><br><picture><source media="(prefers-color-scheme: light)" srcset="assets/toolkit-interfaces-ink.svg"><img src="assets/toolkit-interfaces-clear.svg" width="100%" alt="React, Next.js, TypeScript, Tailwind CSS, and Three.js"></picture></p>
 
-<h3>Toolkit</h3>
+<p><sub>SYSTEMS &amp; DATA</sub><br><picture><source media="(prefers-color-scheme: light)" srcset="assets/toolkit-systems-ink.svg"><img src="assets/toolkit-systems-clear.svg" width="100%" alt="Node.js, Express, Firebase, Supabase, and PostgreSQL"></picture></p>
 
-<p align="center"><sub>THE TOOLS I REACH FOR MOST</sub></p>
+<p><sub>MOBILE &amp; DESIGN</sub><br><img src="assets/toolkit-mobile-design-clear.svg" width="100%" alt="Flutter, Dart, React Native, Figma, and Photoshop"></p>
 
-<p align="center"><strong>INTERFACES</strong><br/><br/><img src="assets/tech-interfaces.svg" width="100%" alt="React, Next.js, TypeScript, Tailwind CSS, Three.js" /></p>
+<br>
 
-<p align="center"><strong>SYSTEMS &amp; DATA</strong><br/><br/><img src="assets/tech-systems.svg" width="100%" alt="Node.js, Express, Firebase, Supabase, PostgreSQL" /></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/editorial-recognition-light.png"><img src="assets/editorial-recognition-dark.png" width="100%" alt="Recognition"></picture></p>
 
-<p align="center"><strong>MOBILE &amp; DESIGN</strong><br/><br/><img src="assets/tech-mobile-design.svg" width="100%" alt="Flutter, Dart, React Native, Figma, Photoshop" /></p>
+**National Second Prize · [Huawei ICT Competition ↗](https://www.nu.edu.ph/nu-lipa/news/nu-manila-demonstrates-ict-excellence-with-three-national-awards-at-huawei)**<br>
+Cloud Track, Philippines · NU Manila Wizards Circle Team 2
 
-<br/>
+**Zero Vector Ventures** · Top 10 finalist with Team Syncra<br>
+**eGovPH Hackathon** · Frontend development for SaanDugo<br>
+**Batch valedictorian** · Best in System capstone award<br>
+**Dean’s Lister** · National University · SM Foundation scholar
 
-<h3>Recognition</h3>
+<br>
 
-**National Second Prize, Cloud Track · Huawei ICT Competition 2026–2027 Philippines**<br/>
-Awarded with NU Manila's Wizards Circle Team 2. [University announcement](https://www.nu.edu.ph/nu-lipa/news/nu-manila-demonstrates-ict-excellence-with-three-national-awards-at-huawei) · [My post](https://www.linkedin.com/feed/update/urn:li:activity:7535231368537051136/)
+<a name="activity"></a>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/editorial-activity-light.png"><img src="assets/editorial-activity-dark.png" width="100%" alt="GitHub activity"></picture></p>
 
-**Top 10 finalist · Zero Vector Ventures validation hackathon**<br/>
-Recognized with Team Syncra from more than 20 teams. [LinkedIn](https://www.linkedin.com/in/harry-nielsen-lagto-5a6776307/)
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/contribution-grid-light.svg"><img src="assets/contribution-grid-dark.svg" width="100%" alt="GitHub contribution calendar in grayscale"></picture></p>
 
-**eGovPH Hackathon**<br/>
-Frontend developer on SaanDugo, a team project helping people find blood availability and connect with facilities. [LinkedIn](https://www.linkedin.com/in/harry-nielsen-lagto-5a6776307/)
+<p align="center"><a href="https://streak-stats.demolab.com/?user=hakkai-asf"><img src="https://streak-stats.demolab.com/?user=hakkai-asf&amp;theme=dark&amp;hide_border=true&amp;background=00000000&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakLabel=FFFFFF&amp;sideLabels=BBBBBB&amp;dates=999999" width="61%" alt="View GitHub contribution streak"></a></p>
 
-**Senior high school batch valedictorian**<br/>
-Ranked 1 of 400, with a Best in System capstone award.
+<p><img src="assets/languages.svg" width="100%" alt="Most used languages by share of detected code in public repositories"></p>
 
-**National University Dean's Lister · SM Foundation scholar**<br/>
-First and second year.
+<br>
 
-<br/>
-
-<h3>GitHub activity</h3>
-
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/contribution-grid-light.svg" /><img src="assets/contribution-grid-dark.svg" width="100%" alt="Black and white GitHub contribution grid for the last year" /></picture></p>
-
-<p align="center"><img src="https://streak-stats.demolab.com?user=hakkai-asf&theme=dark&hide_border=true&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=BBBBBB&dates=999999" width="61%" alt="Current GitHub contribution streak" /></p>
-
-<h3>Most used languages</h3>
-
-<p><sub>SHARE OF DETECTED CODE IN PUBLIC REPOSITORIES</sub></p>
-
-<p align="center"><img src="assets/languages.svg" width="100%" alt="Compact language index with percentages of detected code in public repositories" /></p>
-
-<p align="center"><sub>THE WORK CONTINUES &nbsp; / &nbsp; <a href="mailto:harrylagto@gmail.com">LET'S BUILD SOMETHING</a></sub></p>
+<p><a href="mailto:harrylagto@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/editorial-contact-light.png"><img src="assets/editorial-contact-dark.png" width="100%" alt="Get in touch"></picture></a><br>
+<sub><a href="mailto:harrylagto@gmail.com">harrylagto@gmail.com ↗</a></sub></p>

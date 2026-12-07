@@ -12,7 +12,7 @@
 
 <h3>About me</h3>
 
-<img align="left" src="assets/ascii-star-transparent.gif" width="205" alt="Animated monochrome ASCII star" />
+<img align="left" src="assets/ascii-star-transparent.gif" width="285" alt="Animated monochrome ASCII star" />
 
 I'm Harry, a full-stack developer and Information Technology student at National University, specializing in mobile and web development. I work from product design through frontend, backend, and real-time architecture.
 
@@ -40,11 +40,7 @@ I’m also part of **Syncra**, a startup where I bring that same care to early-s
 
 <h3>At Syncra</h3>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/syncra-sticker-dark.png" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/syncra-sticker-light.png" />
-  <img align="right" src="assets/syncra-sticker-light.png" width="134" alt="Syncra's transparent monochrome logo" />
-</picture>
+<img align="right" src="assets/syncra-mark-transparent.png" width="130" alt="Syncra's transparent black-and-white mark" />
 
 I’m part of **Syncra**, a startup building from ideas toward useful software. My role brings together product thinking, interface design, and full-stack development.
 
@@ -56,11 +52,11 @@ This is where I’m applying what I learn from shipping products with real peopl
 
 <p align="center"><sub>THE TOOLS I REACH FOR MOST</sub></p>
 
-<p align="center"><strong>INTERFACES</strong><br/><br/><img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,threejs&theme=dark" height="64" alt="React, Next.js, TypeScript, Tailwind CSS and Three.js" /></p>
+<p align="center"><strong>INTERFACES</strong><br/><br/><img src="assets/tech-interfaces.svg" width="100%" alt="React, Next.js, TypeScript, Tailwind CSS, Three.js" /></p>
 
-<p align="center"><strong>SYSTEMS &amp; DATA</strong><br/><br/><img src="https://skillicons.dev/icons?i=nodejs,express,firebase,supabase,postgres&theme=dark" height="64" alt="Node.js, Express, Firebase, Supabase and PostgreSQL" /></p>
+<p align="center"><strong>SYSTEMS &amp; DATA</strong><br/><br/><img src="assets/tech-systems.svg" width="100%" alt="Node.js, Express, Firebase, Supabase, PostgreSQL" /></p>
 
-<p align="center"><strong>MOBILE &amp; DESIGN</strong><br/><br/><img src="https://skillicons.dev/icons?i=flutter,dart,react,figma,ps&theme=dark" height="64" alt="Flutter, Dart, React Native, Figma and Photoshop" /></p>
+<p align="center"><strong>MOBILE &amp; DESIGN</strong><br/><br/><img src="assets/tech-mobile-design.svg" width="100%" alt="Flutter, Dart, React Native, Figma, Photoshop" /></p>
 
 <br/>
 

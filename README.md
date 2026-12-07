@@ -7,20 +7,20 @@
 <br>
 
 <p><img align="left" src="assets/ascii-star-transparent.gif" width="42%" alt="Animated monochrome ASCII star"></p>
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/editorial-about-light.png"><img src="assets/editorial-about-dark.png" width="38%" alt="About me"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-about-title-bold-light.png"><img src="assets/profile-about-title-bold-dark.png" width="38%" alt="About me"></picture></p>
 
-**I build for the web and mobile, from the interface to the systems underneath.**
+**I’m Harry, a full-stack developer and Information Technology student at National University in Manila.**
 
-I’m an Information Technology student at National University in Manila. My background in multimedia and layout design shapes how I build software, especially when the work involves real-time interaction.
+My background in multimedia editing and layout design shapes how I build for web and mobile. I bring the same attention to how a screen is laid out, how it responds to input, and how it behaves when the data changes. I’m especially drawn to interactive web projects where the interface and the systems underneath need to work closely together.
 
 <br clear="left">
 
-My work includes a shared 3D classroom, a custom storefront, and an open-source browser extension.
+That interest has taken me from **Klase**, a shared 3D classroom with proximity chat, to a custom storefront for **KingNJet Rugs** and **RightPick**, an open-source browser extension. Across those projects I’ve worked on interface design, frontend implementation, and the integrations that make each product work.
 
 <sub><a href="https://hakkai-menu.vercel.app/">PORTFOLIO ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/harry-nielsen-lagto-5a6776307/">LINKEDIN ↗</a> &nbsp; · &nbsp; <a href="mailto:harrylagto@gmail.com">EMAIL ↗</a></sub>
 
 <a name="work"></a>
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/editorial-work-light.png"><img src="assets/editorial-work-dark.png" width="88%" alt="Selected work"></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-work-title-bold-light.png"><img src="assets/profile-work-title-bold-dark.png" width="88%" alt="Selected work"></picture></p>
 
 <p align="center"><a href="https://klase-room.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-card-klase-light.png"><img src="assets/profile-card-klase-dark.png" width="42%" alt="Klase — a browser-based 3D classroom with avatars, live movement, and proximity chat. Three.js, Colyseus, and Supabase."></picture></a>&emsp;&emsp;<a href="https://www.kingnjet.com/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-card-kingnjet-light.png"><img src="assets/profile-card-kingnjet-dark.png" width="42%" alt="KingNJet Rugs — a custom storefront with tools to manage products and site content. Next.js, Express, and Firebase."></picture></a></p>
 
@@ -28,9 +28,9 @@ My work includes a shared 3D classroom, a custom storefront, and an open-source 
 
 <br>
 
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-startup-bold-light.png"><img src="assets/profile-startup-bold-dark.png" width="100%" alt="Startup · Syncra · Product design and full-stack development"></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-syncra-role-bold-light.png"><img src="assets/profile-syncra-role-bold-dark.png" width="100%" alt="Startup · Syncra · Co-founder and frontend developer"></picture></p>
 
-I’m part of the Syncra team, where I carry interface decisions through to implementation.
+I’m a **co-founder and frontend developer at Syncra**. I help shape what we build and turn product ideas into working interfaces. My focus is on responsive layouts, clear interactions, and reusable components that keep the experience consistent as a product grows.
 
 <br>
 
@@ -41,7 +41,7 @@ I’m part of the Syncra team, where I carry interface decisions through to impl
 
 <p><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-recognition-title-bold-light.png"><img src="assets/profile-recognition-title-bold-dark.png" width="100%" alt="Recognition"></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-award-bold-light.png"><img src="assets/profile-award-bold-dark.png" width="100%" alt="Huawei ICT Competition · National Second Prize"></picture><br>
+<p><strong>National Second Prize</strong> · Huawei ICT Competition<br>
 Cloud Track, Philippines · NU Manila Wizards Circle Team 2<br>
 <sub><a href="https://www.nu.edu.ph/nu-lipa/news/nu-manila-demonstrates-ict-excellence-with-three-national-awards-at-huawei">UNIVERSITY ANNOUNCEMENT ↗</a></sub></p>
 
@@ -56,7 +56,7 @@ Cloud Track, Philippines · NU Manila Wizards Circle Team 2<br>
 <br>
 
 <a name="activity"></a>
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/editorial-activity-light.png"><img src="assets/editorial-activity-dark.png" width="88%" alt="GitHub activity"></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-activity-title-bold-light.png"><img src="assets/profile-activity-title-bold-dark.png" width="88%" alt="GitHub activity"></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: light)" srcset="assets/contribution-grid-light.svg"><img src="assets/contribution-grid-dark.svg" width="100%" alt="GitHub contribution calendar in grayscale"></picture></p>
 

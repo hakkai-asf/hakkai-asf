@@ -21,20 +21,20 @@ I build for web and mobile. I’m especially interested in interactive projects 
 - **[RightPick](https://github.com/hakkai-asf/RightPick)** · An open-source browser extension with selectable AI providers and saved model presets. `JavaScript · Chrome Extensions · AI APIs`
 
 <a name="syncra"></a>
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-syncra-light.webp"><img src="assets/section-poster-syncra-dark.webp" width="100%" alt="Syncra startup poster with the Syncra logo · Co-founder and frontend developer"></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-syncra-compact-light.webp"><img src="assets/section-poster-syncra-compact-dark.webp" width="100%" alt="Syncra startup poster with the Syncra logo · Co-founder and frontend developer"></picture></p>
 
 I’m a **co-founder and frontend developer** at Syncra. I help shape what we build and turn product ideas into responsive interfaces with clear interactions and components the team can reuse.
 
 <a name="toolkit"></a>
 <div>
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-toolkit-heading-light.webp"><img src="assets/section-poster-toolkit-heading-dark.webp" width="100%" alt="The Toolkit · Condensed screenprint lettering with an etched code-bracket illustration"></picture><br>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-toolkit-heading-compact-light.webp"><img src="assets/section-poster-toolkit-heading-compact-dark.webp" width="100%" alt="The Toolkit · Condensed screenprint lettering with an etched code-bracket illustration"></picture><br>
 <picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/toolkit-print-interfaces-light.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/toolkit-print-interfaces-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/toolkit-print-interfaces-light.gif"><img src="assets/toolkit-print-interfaces-dark.gif" width="100%" alt="Interfaces, scrolling right: React, Next.js, TypeScript, Tailwind CSS, Three.js."></picture><br>
 <picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/toolkit-print-systems-light.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/toolkit-print-systems-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/toolkit-print-systems-light.gif"><img src="assets/toolkit-print-systems-dark.gif" width="100%" alt="Systems and data, scrolling left: Node.js, Express, Firebase, Supabase, PostgreSQL."></picture><br>
 <picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/toolkit-print-mobile-design-light.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/toolkit-print-mobile-design-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/toolkit-print-mobile-design-light.gif"><img src="assets/toolkit-print-mobile-design-dark.gif" width="100%" alt="Mobile and design, scrolling right: Flutter, Dart, React Native, Figma, Photoshop."></picture>
 </div>
 
 <a name="recognition"></a>
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-recognition-light.webp"><img src="assets/section-poster-recognition-dark.webp" width="100%" alt="Recognition · Huawei ICT Competition national second prize, Zero Vector Ventures top 10 finalist, eGovPH Hackathon, and academic honors"></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-recognition-compact-light.webp"><img src="assets/section-poster-recognition-compact-dark.webp" width="100%" alt="Recognition · Huawei ICT Competition national second prize, Zero Vector Ventures top 10 finalist, eGovPH Hackathon, and academic honors"></picture></p>
 
 <details>
 <summary>Award details and sources</summary>
@@ -51,7 +51,7 @@ Cloud Track, Philippines · NU Manila Wizards Circle Team 2
 
 <a name="activity"></a>
 
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-github-activity-light.webp"><img src="assets/section-poster-github-activity-dark.webp" width="100%" alt="GitHub Activity · Contributions, streak, and languages. Screenprinted lettering with an illustrated Git branch motif."></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-github-activity-compact-light.webp"><img src="assets/section-poster-github-activity-compact-dark.webp" width="100%" alt="GitHub Activity · Contributions, streak, and languages. Screenprinted lettering with an illustrated Git branch motif."></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: light)" srcset="assets/contribution-grid-light.svg"><img src="assets/contribution-grid-dark.svg" width="100%" alt="GitHub contribution calendar in grayscale"></picture></p>
 

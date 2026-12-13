@@ -98,32 +98,62 @@ if len(days) < 350:
 days.sort()
 first_sunday = days[0][0] - timedelta(days=(days[0][0].weekday() + 1) % 7)
 total_contributions = sum(count for _, _, count in days)
+active_days = sum(count > 0 for _, _, count in days)
+week_count = (days[-1][0] - first_sunday).days // 7 + 1
 
 
-def contribution_grid(name, palette, foreground, muted):
-    parts = start(760, 163, "GitHub contribution calendar for the last year")
-    parts.append(txt(0, 17, "GITHUB CONTRIBUTIONS", 13, foreground, "bold"))
-    parts.append(txt(760, 17, f"{total_contributions:,} IN THE LAST YEAR", 11, muted, anchor="end"))
-    seen_months = set()
-    for day, level, _ in days:
-        week = (day - first_sunday).days // 7
-        weekday = (day.weekday() + 1) % 7
-        x, y = 48 + week * 13.1, 50 + weekday * 14
-        parts.append(f'<rect x="{x:.1f}" y="{y}" width="10" height="10" rx="1.5" fill="{palette[level]}"/>')
-        key = (day.year, day.month)
-        if day.day <= 7 and key not in seen_months:
-            parts.append(txt(f"{x:.1f}", 42, day.strftime("%b").upper(), 10, muted))
-            seen_months.add(key)
-    for weekday, label in ((1, "MON"), (3, "WED"), (5, "FRI")):
-        parts.append(txt(0, 59 + weekday * 14, label, 9, muted))
-    save(name, parts)
+def contribution_calendar(theme, palette, foreground, muted, compact=False):
+    width = 360 if compact else 760
+    weeks_per_row = (week_count + 1) // 2 if compact else week_count
+    row_starts = range(0, week_count, weeks_per_row)
+    row_height = 119
+    height = 80 + len(row_starts) * row_height
+    label = f"{total_contributions:,} contributions across {active_days:,} active days in the last 12 months"
+    parts = start(width, height, label)
+    parts.append(f"<title>{escape(label)}</title>")
+    parts.append(txt(0, 33, f"{total_contributions:,}", 34, foreground, "bold"))
+    parts.append(txt(1, 51, "CONTRIBUTIONS", 11, foreground, "bold"))
+    parts.append(txt(width, 25, "LAST 12 MONTHS", 12, muted, "bold", anchor="end"))
+    parts.append(txt(width, 46, f"{active_days:,} ACTIVE DAYS", 12, muted, anchor="end"))
+
+    grid_left = 34
+    pitch = (width - grid_left - 2) / weeks_per_row
+    cell = min(11, pitch - 2)
+    for row, first_week in enumerate(row_starts):
+        grid_top = 78 + row * row_height
+        last_month_label = grid_left - 31
+        for weekday, label in ((1, "MON"), (3, "WED"), (5, "FRI")):
+            parts.append(txt(0, grid_top + weekday * 13 + 8, label, 10, muted))
+
+        for day, level, _ in days:
+            week = (day - first_sunday).days // 7
+            if not first_week <= week < first_week + weeks_per_row:
+                continue
+            weekday = (day.weekday() + 1) % 7
+            x, y = grid_left + (week - first_week) * pitch, grid_top + weekday * 13
+            parts.append(f'<rect x="{x:.2f}" y="{y}" width="{cell:.2f}" height="{cell:.2f}" rx="1" fill="{palette[level]}"/>')
+
+            if week == first_week or day.day == 1:
+                label_x = min(x, width - 26)
+                if label_x - last_month_label >= 30:
+                    parts.append(txt(f"{label_x:.2f}", grid_top - 8, day.strftime("%b").upper(), 11, muted, "bold"))
+                    last_month_label = label_x
+
+    legend_x, legend_y = width - 134, height - 19
+    parts.append(txt(legend_x, legend_y + 9, "LESS", 10, muted))
+    for level, fill in enumerate(palette):
+        x = legend_x + 32 + level * 13
+        parts.append(f'<rect x="{x}" y="{legend_y}" width="10" height="10" rx="1" fill="{fill}"/>')
+    parts.append(txt(width, legend_y + 9, "MORE", 10, muted, anchor="end"))
+    suffix = "-mobile" if compact else ""
+    save(f"contribution-calendar{suffix}-{theme}.svg", parts)
 
 
-contribution_grid("contribution-grid-dark.svg",
-                  ["#272727", "#4c4c4c", "#797979", "#b5b5b5", "#f5f5f5"],
-                  "#e8e8e8", "#9b9b9b")
-contribution_grid("contribution-grid-light.svg",
-                  ["#e5e5e5", "#c6c6c6", "#999999", "#666666", "#202020"],
-                  "#222222", "#666666")
+for theme, colors, foreground, muted in (
+    ("dark", ("#282828", "#525252", "#828282", "#bcbcbc", "#f5f5f5"), "#f1f1f1", "#b5b5b5"),
+    ("light", ("#e9e9e9", "#c6c6c6", "#969696", "#595959", "#202020"), "#202020", "#595959"),
+):
+    contribution_calendar(theme, colors, foreground, muted)
+    contribution_calendar(theme, colors, foreground, muted, compact=True)
 
 print(f"Updated {len(repos)}-repo language index and {total_contributions} contributions")

@@ -1,7 +1,7 @@
 <div align="center">
 <img src="assets/profile-hands-compact.gif" width="100%" alt="Animated ASCII hands reaching toward one another"><br>
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-ink-light.png"><img src="assets/hero-ink-dark.png" width="100%" alt="Harry Lagto · Full-stack developer in Manila. Black-and-white typography poster with illustrated eyes and a sports coupe, highlighting Klase, KingNJet Rugs, RightPick, Syncra, and the Huawei ICT Competition award."></picture><br>
-<img src="assets/profile-eyes-compact.gif" width="100%" alt="Manga eyes revealed through an animated torn opening">
+<img src="assets/profile-eyes-aligned.gif" width="100%" alt="Manga eyes revealed through an animated torn opening">
 </div>
 
 <p align="center"><a href="https://hakkai-menu.vercel.app/">Portfolio</a> &nbsp; / &nbsp; <a href="#work">Work</a> &nbsp; / &nbsp; <a href="#activity">Activity</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/harry-nielsen-lagto-5a6776307/">LinkedIn</a> &nbsp; / &nbsp; <a href="mailto:harrylagto@gmail.com">Email</a></p>
@@ -14,7 +14,7 @@ I’m **Harry Lagto**, a full-stack developer and Information Technology student
 I build for web and mobile. I’m especially interested in interactive projects where the interface and the systems beneath it need to work closely together.
 
 <a name="work"></a>
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-selected-work-light.webp"><img src="assets/section-poster-selected-work-dark.webp" width="100%" alt="Selected Work · Klase and KingNJet Rugs side by side, with RightPick centered below."></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-selected-work-low-light.webp"><img src="assets/section-poster-selected-work-low-dark.webp" width="100%" alt="Selected Work · Klase and KingNJet Rugs side by side, with RightPick centered below."></picture></p>
 
 - **[Klase](https://klase-room.vercel.app/)** · A shared 3D classroom with avatars, real-time movement, and proximity chat. `Three.js · Colyseus · Supabase`
 - **[KingNJet Rugs](https://www.kingnjet.com/)** · A custom storefront with tools to manage products and site content. `Next.js · Express · Firebase`
@@ -27,14 +27,14 @@ I’m a **co-founder and frontend developer** at Syncra. I help shape what we bu
 
 <a name="toolkit"></a>
 <div>
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-toolkit-heading-compact-light.webp"><img src="assets/section-poster-toolkit-heading-compact-dark.webp" width="100%" alt="The Toolkit · Condensed screenprint lettering with an etched code-bracket illustration"></picture><br>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-toolkit-heading-low-light.webp"><img src="assets/section-poster-toolkit-heading-low-dark.webp" width="100%" alt="The Toolkit · Condensed screenprint lettering with an etched code-bracket illustration"></picture><br>
 <picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/toolkit-print-interfaces-light.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/toolkit-print-interfaces-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/toolkit-print-interfaces-light.gif"><img src="assets/toolkit-print-interfaces-dark.gif" width="100%" alt="Interfaces, scrolling right: React, Next.js, TypeScript, Tailwind CSS, Three.js."></picture><br>
 <picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/toolkit-print-systems-light.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/toolkit-print-systems-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/toolkit-print-systems-light.gif"><img src="assets/toolkit-print-systems-dark.gif" width="100%" alt="Systems and data, scrolling left: Node.js, Express, Firebase, Supabase, PostgreSQL."></picture><br>
 <picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/toolkit-print-mobile-design-light.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/toolkit-print-mobile-design-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/toolkit-print-mobile-design-light.gif"><img src="assets/toolkit-print-mobile-design-dark.gif" width="100%" alt="Mobile and design, scrolling right: Flutter, Dart, React Native, Figma, Photoshop."></picture>
 </div>
 
 <a name="recognition"></a>
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-recognition-compact-light.webp"><img src="assets/section-poster-recognition-compact-dark.webp" width="100%" alt="Recognition · Huawei ICT Competition national second prize, Zero Vector Ventures top 10 finalist, eGovPH Hackathon, and academic honors"></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-recognition-low-light.webp"><img src="assets/section-poster-recognition-low-dark.webp" width="100%" alt="Recognition · Huawei ICT Competition national second prize, Zero Vector Ventures top 10 finalist, eGovPH Hackathon, and academic honors"></picture></p>
 
 <details>
 <summary>Award details and sources</summary>
@@ -51,9 +51,9 @@ Cloud Track, Philippines · NU Manila Wizards Circle Team 2
 
 <a name="activity"></a>
 
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-github-activity-compact-light.webp"><img src="assets/section-poster-github-activity-compact-dark.webp" width="100%" alt="GitHub Activity · Contributions, streak, and languages. Screenprinted lettering with an illustrated Git branch motif."></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-github-activity-low-light.webp"><img src="assets/section-poster-github-activity-low-dark.webp" width="100%" alt="GitHub Activity · Contributions, streak, and languages. Screenprinted lettering with an illustrated Git branch motif."></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/contribution-grid-light.svg"><img src="assets/contribution-grid-dark.svg" width="100%" alt="GitHub contribution calendar in grayscale"></picture></p>
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/contribution-calendar-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/contribution-calendar-mobile-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/contribution-calendar-light.svg"><img src="assets/contribution-calendar-dark.svg" width="100%" alt="GitHub contribution calendar in grayscale, showing total contributions, active days, and daily activity over the last 12 months."></picture></p>
 
 <p align="center"><a href="https://streak-stats.demolab.com/?user=hakkai-asf"><picture><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=hakkai-asf&amp;theme=default&amp;hide_border=true&amp;background=00000000&amp;ring=202020&amp;fire=202020&amp;currStreakLabel=202020&amp;sideLabels=353535&amp;dates=545454"><img src="https://streak-stats.demolab.com/?user=hakkai-asf&amp;theme=dark&amp;hide_border=true&amp;background=00000000&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakLabel=FFFFFF&amp;sideLabels=BBBBBB&amp;dates=999999" width="61%" alt="View GitHub contribution streak"></picture></a></p>
 

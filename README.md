@@ -1,43 +1,41 @@
-<p align="center"><img src="assets/harry-lagto-print-poster.png" width="100%" alt="Harry Lagto · Full-stack developer in Manila. Black-and-white typography poster with illustrated eyes and a sports coupe, highlighting Klase, KingNJet Rugs, RightPick, Syncra, and the Huawei ICT Competition award."></p>
-
-<p align="center"><img src="assets/profile-eyes.gif" width="100%" alt="Manga eyes revealed through an animated torn opening"></p>
+<div align="center">
+<img src="assets/profile-hands.gif" width="100%" alt="Animated ASCII hands reaching toward one another"><br>
+<img src="assets/harry-lagto-print-poster.png" width="100%" alt="Harry Lagto · Full-stack developer in Manila. Black-and-white typography poster with illustrated eyes and a sports coupe, highlighting Klase, KingNJet Rugs, RightPick, Syncra, and the Huawei ICT Competition award."><br>
+<img src="assets/profile-eyes.gif" width="100%" alt="Manga eyes revealed through an animated torn opening">
+</div>
 
 <p align="center"><a href="https://hakkai-menu.vercel.app/">Portfolio</a> &nbsp; / &nbsp; <a href="#work">Work</a> &nbsp; / &nbsp; <a href="#activity">Activity</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/harry-nielsen-lagto-5a6776307/">LinkedIn</a> &nbsp; / &nbsp; <a href="mailto:harrylagto@gmail.com">Email</a></p>
 
-### About me
-
-<img align="right" src="assets/ascii-star-transparent.gif" width="24%" alt="Animated ASCII star">
+<a name="about"></a>
+<p align="center"><img src="assets/profile-print-about.png" width="72%" alt="About me · Full-stack developer · National University, Manila"> <img src="assets/ascii-star-transparent.gif" width="25%" alt="Animated ASCII diamond"></p>
 
 I’m **Harry Lagto**, a full-stack developer and Information Technology student at **National University in Manila**. My background in multimedia editing and layout design shapes how I organize a screen, build interactions, and respond to changes in data.
 
 I build for web and mobile. I’m especially interested in interactive projects where the interface and the systems beneath it need to work closely together.
 
-<br clear="right">
-
-<p align="center"><img src="assets/profile-hands.gif" width="64%" alt="Animated ASCII hands reaching toward one another"></p>
-
 <a name="work"></a>
-
-### Selected work
+<p><img src="assets/profile-print-work.png" width="100%" alt="Selected work poster with the actual project thumbnails for Klase, KingNJet Rugs, and RightPick"></p>
 
 - **[Klase](https://klase-room.vercel.app/)** · A shared 3D classroom with avatars, real-time movement, and proximity chat. `Three.js · Colyseus · Supabase`
 - **[KingNJet Rugs](https://www.kingnjet.com/)** · A custom storefront with tools to manage products and site content. `Next.js · Express · Firebase`
 - **[RightPick](https://github.com/hakkai-asf/RightPick)** · An open-source browser extension with selectable AI providers and saved model presets. `JavaScript · Chrome Extensions · AI APIs`
 
-<details>
-<summary>Project previews</summary>
-
-<p align="center"><a href="https://klase-room.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-card-klase-light.png"><img src="assets/profile-card-klase-dark.png" width="31%" alt="Klase project preview"></picture></a>&ensp;<a href="https://www.kingnjet.com/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-card-kingnjet-light.png"><img src="assets/profile-card-kingnjet-dark.png" width="31%" alt="KingNJet Rugs project preview"></picture></a>&ensp;<a href="https://github.com/hakkai-asf/RightPick"><picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-card-rightpick-light.png"><img src="assets/profile-card-rightpick-dark.png" width="31%" alt="RightPick project preview"></picture></a></p>
-
-</details>
-
-### Syncra
+<a name="syncra"></a>
+<p><img src="assets/profile-print-syncra.png" width="100%" alt="Syncra startup poster with the Syncra logo · Co-founder and frontend developer"></p>
 
 I’m a **co-founder and frontend developer** at Syncra. I help shape what we build and turn product ideas into responsive interfaces with clear interactions and components the team can reuse.
 
-### Toolkit
+<a name="toolkit"></a>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-toolkit-carousel-still.png"><img src="assets/profile-toolkit-carousel.gif" width="100%" alt="Toolkit carousel: React, Next.js, TypeScript, Tailwind CSS, Three.js, Node.js, Express, Firebase, Supabase, PostgreSQL, Flutter, Dart, React Native, Figma, and Photoshop."></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/poster-toolkit-icons-light.svg"><img src="assets/poster-toolkit-icons-dark.svg" width="100%" alt="Interfaces: React, Next.js, TypeScript, Tailwind CSS, Three.js. Systems and data: Node.js, Express, Firebase, Supabase, PostgreSQL. Mobile and design: Flutter, Dart, React Native, Figma, Photoshop."></picture></p>
+<details>
+<summary>View the full toolkit</summary>
+
+- **Interfaces:** React, Next.js, TypeScript, Tailwind CSS, Three.js
+- **Systems and data:** Node.js, Express, Firebase, Supabase, PostgreSQL
+- **Mobile and design:** Flutter, Dart, React Native, Figma, Photoshop
+
+</details>
 
 ### Recognition
 

@@ -7,26 +7,26 @@
 <p align="center"><a href="https://hakkai-menu.vercel.app/">Portfolio</a> &nbsp; / &nbsp; <a href="#work">Work</a> &nbsp; / &nbsp; <a href="#activity">Activity</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/harry-nielsen-lagto-5a6776307/">LinkedIn</a> &nbsp; / &nbsp; <a href="mailto:harrylagto@gmail.com">Email</a></p>
 
 <a name="about"></a>
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-ink-about-light.png"><img src="assets/section-ink-about-dark.png" width="73%" alt="About me · Full-stack developer · National University, Manila. Manga-style ink illustration of a developer at a laptop."></picture> <img src="assets/ascii-star-transparent.gif" width="24%" alt="Animated ASCII diamond"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-about-me-skeleton-light.webp"><img src="assets/section-poster-about-me-skeleton-dark.webp" width="73%" alt="About Me · Harry Lagto, full-stack developer and IT student at National University in Manila. Screenprinted illustration of a hooded skeleton at a laptop."></picture> <img src="assets/ascii-star-transparent.gif" width="24%" alt="Animated ASCII diamond"></p>
 
 I’m **Harry Lagto**, a full-stack developer and Information Technology student at **National University in Manila**. My background in multimedia editing and layout design shapes how I organize a screen, build interactions, and respond to changes in data.
 
 I build for web and mobile. I’m especially interested in interactive projects where the interface and the systems beneath it need to work closely together.
 
 <a name="work"></a>
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-ink-work-light.png"><img src="assets/section-ink-work-dark.png" width="100%" alt="Selected work poster with the actual project thumbnails for Klase, KingNJet Rugs, and RightPick"></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-selected-work-light.webp"><img src="assets/section-poster-selected-work-dark.webp" width="100%" alt="Selected Work · Klase and KingNJet Rugs side by side, with RightPick centered below."></picture></p>
 
 - **[Klase](https://klase-room.vercel.app/)** · A shared 3D classroom with avatars, real-time movement, and proximity chat. `Three.js · Colyseus · Supabase`
 - **[KingNJet Rugs](https://www.kingnjet.com/)** · A custom storefront with tools to manage products and site content. `Next.js · Express · Firebase`
 - **[RightPick](https://github.com/hakkai-asf/RightPick)** · An open-source browser extension with selectable AI providers and saved model presets. `JavaScript · Chrome Extensions · AI APIs`
 
 <a name="syncra"></a>
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-ink-syncra-light.png"><img src="assets/section-ink-syncra-dark.png" width="100%" alt="Syncra startup poster with the Syncra logo · Co-founder and frontend developer"></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-syncra-light.webp"><img src="assets/section-poster-syncra-dark.webp" width="100%" alt="Syncra startup poster with the Syncra logo · Co-founder and frontend developer"></picture></p>
 
 I’m a **co-founder and frontend developer** at Syncra. I help shape what we build and turn product ideas into responsive interfaces with clear interactions and components the team can reuse.
 
 <a name="toolkit"></a>
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-ink-toolkit-light.png"><img src="assets/section-ink-toolkit-dark.png" width="100%" alt="Toolkit · Interfaces, systems and data, mobile and design"></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-toolkit-heading-light.webp"><img src="assets/section-poster-toolkit-heading-dark.webp" width="100%" alt="The Toolkit · Condensed screenprint lettering with an etched code-bracket illustration"></picture></p>
 <div>
 <picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/toolkit-print-interfaces-light.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/toolkit-print-interfaces-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/toolkit-print-interfaces-light.gif"><img src="assets/toolkit-print-interfaces-dark.gif" width="100%" alt="Interfaces, scrolling right: React, Next.js, TypeScript, Tailwind CSS, Three.js."></picture><br>
 <picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/toolkit-print-systems-light.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/toolkit-print-systems-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/toolkit-print-systems-light.gif"><img src="assets/toolkit-print-systems-dark.gif" width="100%" alt="Systems and data, scrolling left: Node.js, Express, Firebase, Supabase, PostgreSQL."></picture><br>
@@ -34,7 +34,9 @@ I’m a **co-founder and frontend developer** at Syncra. I help shape what we bu
 </div>
 
 <details>
-<summary>View the full toolkit</summary>
+<summary>View the toolkit print and tool list</summary>
+
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-toolkit-light.webp"><img src="assets/section-poster-toolkit-dark.webp" width="100%" alt="The Toolkit print poster with the monochrome logos arranged in three rows"></picture></p>
 
 - **Interfaces:** React, Next.js, TypeScript, Tailwind CSS, Three.js
 - **Systems and data:** Node.js, Express, Firebase, Supabase, PostgreSQL
@@ -43,7 +45,10 @@ I’m a **co-founder and frontend developer** at Syncra. I help shape what we bu
 </details>
 
 <a name="recognition"></a>
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-ink-recognition-light.png"><img src="assets/section-ink-recognition-dark.png" width="100%" alt="Recognition · Competitions and academic honors"></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-recognition-light.webp"><img src="assets/section-poster-recognition-dark.webp" width="100%" alt="Recognition · Huawei ICT Competition national second prize, Zero Vector Ventures top 10 finalist, eGovPH Hackathon, and academic honors"></picture></p>
+
+<details>
+<summary>Award details and sources</summary>
 
 **National Second Prize** · [Huawei ICT Competition](https://www.nu.edu.ph/nu-lipa/news/nu-manila-demonstrates-ict-excellence-with-three-national-awards-at-huawei)<br>
 Cloud Track, Philippines · NU Manila Wizards Circle Team 2
@@ -53,9 +58,11 @@ Cloud Track, Philippines · NU Manila Wizards Circle Team 2
 - **Batch valedictorian** · Best in System capstone award
 - **Dean’s Lister** · National University · SM Foundation scholar
 
+</details>
+
 <a name="activity"></a>
 
-<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-ink-activity-light.png"><img src="assets/section-ink-activity-dark.png" width="100%" alt="GitHub Activity · Contributions, streak, and languages"></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-github-activity-light.webp"><img src="assets/section-poster-github-activity-dark.webp" width="100%" alt="GitHub Activity · Contributions, streak, and languages. Screenprinted lettering with an illustrated Git branch motif."></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: light)" srcset="assets/contribution-grid-light.svg"><img src="assets/contribution-grid-dark.svg" width="100%" alt="GitHub contribution calendar in grayscale"></picture></p>
 

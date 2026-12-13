@@ -60,6 +60,13 @@ if other:
 # One proportional strip and a compact legend, with no card background.
 w, h = 760, 137
 parts = start(w, h, "Most used languages by code bytes in public repositories")
+light_shades = ["#181818", "#484848", "#6c6c6c", "#8e8e8e", "#acacac", "#c8c8c8"]
+light_rules = [
+    f"rect:nth-of-type({index}), circle:nth-of-type({index}) {{ fill: {shade}; }}"
+    for index, shade in enumerate(light_shades, start=1)
+]
+parts.append('<style>@media (prefers-color-scheme: light) { text { fill: #424242; } '
+             + " ".join(light_rules) + " }</style>")
 parts.append(txt(0, 18, "LANGUAGES", 13, "#a0a0a0", "bold"))
 parts.append(txt(w, 18, "PUBLIC REPOSITORIES / CODE BYTES", 10, "#858585", anchor="end"))
 shades = ["#ffffff", "#c9c9c9", "#999999", "#707070", "#505050", "#303030"]

@@ -1,0 +1,7 @@
+# Poster artwork
+
+`poster-ink-triptych.png` was generated with the built-in imagegen tool using the supplied poster references for visual direction.
+
+## Generation prompt
+
+Use case: stylized-concept. Asset: wide horizontal art panel underneath the bold typography masthead of a personal GitHub profile. Make an original modern black-and-white underground graphic-design zine montage. Left half: extremely close crop of an original, anonymous manga character's eyes, eyes looking straight into camera with strong ink shading and black hair shape emerging from black; natural dark irises, white halftone paper highlights. Center seam: precise thin white perspective grids and modern Tokyo-style tower silhouettes angled like a split-panel comic, with hard light and shadow. Right half: rear three-quarter silhouette of a generic unbranded 1990s Japanese sports coupe, clean cream-white screenprint ink drawing set against a black city expressway at night, crisp technical linework. Compose as one continuous triptych with black gutters, use a true landscape layout, fill the frame decisively across the width, details positioned through the horizontal middle. Only carbon black, white, and grey halftone. Photocopied manga print grain, spare fine technical registration lines, no gradients, no soft watercolor, no cute cartoon look. No lettering, words, logos, signatures, or watermarks. No sepia, no archival photographs, no nostalgic horse carriages. Original illustration, avoid identifiable anime characters and trademarked car badging.

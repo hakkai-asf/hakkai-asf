@@ -1,5 +1,5 @@
 <div align="center">
-<img src="assets/profile-hands-compact.gif" width="100%" alt="Animated ASCII hands reaching toward one another"><br>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-hands-bright-light.gif"><img src="assets/profile-hands-bright-dark.gif" width="100%" alt="Animated ASCII hands reaching toward one another"></picture><br>
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-4k-light.png"><img src="assets/hero-4k-dark.png" width="100%" alt="Harry Lagto · Full-stack developer in Manila. Black-and-white typography poster with illustrated eyes, a sports coupe, and a Mount Fuji and torii art strip, highlighting Klase, KingNJet Rugs, RightPick, Syncra, and the Huawei ICT Competition award."></picture><br>
 <img src="assets/profile-eyes-aligned.gif" width="100%" alt="Manga eyes revealed through an animated torn opening">
 </div>

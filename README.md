@@ -1,7 +1,6 @@
 <div align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-hands-bright-light.gif"><img src="assets/profile-hands-bright-dark.gif" width="100%" alt="Animated ASCII hands reaching toward one another"></picture><br>
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-4k-light.png"><img src="assets/hero-4k-dark.png" width="100%" alt="Harry Lagto · Full-stack developer in Manila. Black-and-white typography poster with illustrated eyes, a sports coupe, and a Mount Fuji and torii art strip, highlighting Klase, KingNJet Rugs, RightPick, Syncra, and the Huawei ICT Competition award."></picture><br>
-<img src="assets/profile-eyes-aligned.gif" width="100%" alt="Manga eyes revealed through an animated torn opening">
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-hands-bright-light.gif"><img src="assets/profile-hands-bright-dark.gif" width="100%" alt="Animated ASCII hands reaching toward one another"></picture>
 </div>
 
 <p align="center"><a href="https://hakkai-menu.vercel.app/">Portfolio</a> &nbsp; / &nbsp; <a href="#work">Work</a> &nbsp; / &nbsp; <a href="#activity">Activity</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/harry-nielsen-lagto-5a6776307/">LinkedIn</a> &nbsp; / &nbsp; <a href="mailto:harrylagto@gmail.com">Email</a></p>
@@ -12,6 +11,8 @@
 I’m **Harry Lagto**, a full-stack developer and Information Technology student at **National University in Manila**. My background in multimedia editing and layout design shapes how I organize a screen, build interactions, and respond to changes in data.
 
 I build for web and mobile. I’m especially interested in interactive projects where the interface and the systems beneath it need to work closely together.
+
+<p><img src="assets/profile-eyes-aligned.gif" width="100%" alt="Manga eyes revealed through an animated torn opening"></p>
 
 <a name="work"></a>
 <p><picture><source media="(prefers-color-scheme: light)" srcset="assets/section-poster-selected-work-4k-light.png"><img src="assets/section-poster-selected-work-4k-dark.png" width="100%" alt="Selected Work · Klase and KingNJet Rugs side by side, with RightPick centered below."></picture></p>

@@ -121,7 +121,7 @@ def contribution_calendar(theme, palette, foreground, muted, compact=False):
     cell = min(11, pitch - 2)
     for row, first_week in enumerate(row_starts):
         grid_top = 78 + row * row_height
-        last_month_label = grid_left - 31
+        months = {}
         for weekday, label in ((1, "MON"), (3, "WED"), (5, "FRI")):
             parts.append(txt(0, grid_top + weekday * 13 + 8, label, 10, muted))
 
@@ -133,11 +133,14 @@ def contribution_calendar(theme, palette, foreground, muted, compact=False):
             x, y = grid_left + (week - first_week) * pitch, grid_top + weekday * 13
             parts.append(f'<rect x="{x:.2f}" y="{y}" width="{cell:.2f}" height="{cell:.2f}" rx="1" fill="{palette[level]}"/>')
 
-            if week == first_week or day.day == 1:
-                label_x = min(x, width - 26)
-                if label_x - last_month_label >= 30:
-                    parts.append(txt(f"{label_x:.2f}", grid_top - 8, day.strftime("%b").upper(), 11, muted, "bold"))
-                    last_month_label = label_x
+            months.setdefault((day.year, day.month), (min(x, width - 26), day.strftime("%b").upper()))
+
+        month_labels = list(months.values())
+        if len(month_labels) > 1 and month_labels[1][0] - month_labels[0][0] < 25:
+            # At a partial first month, give the next month's label room to fit.
+            month_labels = month_labels[1:]
+        for x, month in month_labels:
+            parts.append(txt(f"{x:.2f}", grid_top - 8, month, 11, muted, "bold"))
 
     legend_x, legend_y = width - 134, height - 19
     parts.append(txt(legend_x, legend_y + 9, "LESS", 10, muted))
@@ -145,8 +148,8 @@ def contribution_calendar(theme, palette, foreground, muted, compact=False):
         x = legend_x + 32 + level * 13
         parts.append(f'<rect x="{x}" y="{legend_y}" width="10" height="10" rx="1" fill="{fill}"/>')
     parts.append(txt(width, legend_y + 9, "MORE", 10, muted, anchor="end"))
-    suffix = "-mobile" if compact else ""
-    save(f"contribution-calendar{suffix}-{theme}.svg", parts)
+    layout = "halves" if compact else "year"
+    save(f"contribution-calendar-{layout}-{theme}.svg", parts)
 
 
 for theme, colors, foreground, muted in (
